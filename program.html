@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Program | EarthON</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/program.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- Swiper -->
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+
+<body>
+
+  <!-- =========================
+       NAV
+  ========================== -->
+  <nav class="nav">
+
+    <div class="container nav-wrap">
+
+      <a href="index.html" class="logo">EarthON</a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="program.html">Program</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- =========================
+       1. PAGE HERO
+  ========================== -->
+  <section class="program-hero" data-aos="fade-up">
+
+    <div class="container">
+
+      <h1>Our Programs</h1>
+
+      <p>
+        Explore environmental missions, volunteer campaigns,
+        and sustainability projects around the world.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       2. CATEGORY FILTER
+  ========================== -->
+  <section class="program-filter section" data-aos="fade-up" data-aos-delay="100">
+
+    <div class="container">
+
+      <div class="filter-wrap">
+
+        <button class="filter-btn active" data-filter="all">
+          All
+        </button>
+
+        <button class="filter-btn" data-filter="climate">
+          Climate
+        </button>
+
+        <button class="filter-btn" data-filter="ocean">
+          Ocean
+        </button>
+
+        <button class="filter-btn" data-filter="forest">
+          Forest
+        </button>
+
+        <button class="filter-btn" data-filter="community">
+          Community
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       3. PROGRAM GRID
+  ========================== -->
+  <section class="program-grid-section" data-aos="fade-up" data-aos-delay="150">
+
+    <div class="container">
+
+      <div class="program-grid">
+
+        <!-- card -->
+        <article class="program-card climate">
+
+          <img
+          src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1200"
+          alt="program">
+
+          <div class="program-content">
+
+            <span class="badge">Climate</span>
+
+            <h3>Carbon Neutral Mission</h3>
+
+            <p>
+              Reduce emissions through sustainable daily actions.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- card -->
+        <article class="program-card ocean">
+
+          <img
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200"
+          alt="program">
+
+          <div class="program-content">
+
+            <span class="badge">Ocean</span>
+
+            <h3>Beach Cleanup</h3>
+
+            <p>
+              Participate in marine pollution cleanup activities.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- card -->
+        <article class="program-card forest">
+
+          <img
+          src="https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=1200"
+          alt="program">
+
+          <div class="program-content">
+
+            <span class="badge">Forest</span>
+
+            <h3>Tree Planting</h3>
+
+            <p>
+              Restore ecosystems through global tree campaigns.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- card -->
+        <article class="program-card community">
+
+          <img
+          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200"
+          alt="program">
+
+          <div class="program-content">
+
+            <span class="badge">Community</span>
+
+            <h3>Eco Volunteer Camp</h3>
+
+            <p>
+              Join local environmental volunteer communities.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- card -->
+        <article class="program-card climate">
+
+          <img
+          src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?q=80&w=1200"
+          alt="program">
+
+          <div class="program-content">
+
+            <span class="badge">Climate</span>
+
+            <h3>Green Energy Challenge</h3>
+
+            <p>
+              Promote renewable energy and sustainable resources.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- card -->
+        <article class="program-card ocean">
+
+          <img
+          src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1200"
+          alt="program">
+
+          <div class="program-content">
+
+            <span class="badge">Ocean</span>
+
+            <h3>Plastic Free Week</h3>
+
+            <p>
+              Reduce single-use plastics in everyday life.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       4. SWIPER MISSION
+  ========================== -->
+  <section class="mission section" data-aos="fade-up" data-aos-delay="200">
+
+    <div class="container">
+
+      <div class="section-head">
+
+        <div>
+          <span class="badge">Mission</span>
+          <h2>Recommended Missions</h2>
+        </div>
+
+        <div class="mission-nav">
+
+          <button class="mission-prev">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+
+          <button class="mission-next">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="swiper missionSwiper">
+
+        <div class="swiper-wrapper">
+
+          <!-- slide -->
+          <div class="swiper-slide">
+
+            <div class="mission-card">
+
+              <h3>7-Day Eco Challenge</h3>
+
+              <p>
+                Complete sustainable actions every day for a week.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- slide -->
+          <div class="swiper-slide">
+
+            <div class="mission-card">
+
+              <h3>Zero Plastic Mission</h3>
+
+              <p>
+                Eliminate disposable plastics from your routine.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- slide -->
+          <div class="swiper-slide">
+
+            <div class="mission-card">
+
+              <h3>Bike To Work</h3>
+
+              <p>
+                Reduce carbon emissions with eco transportation.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- slide -->
+          <div class="swiper-slide">
+
+            <div class="mission-card">
+
+              <h3>Save Water Campaign</h3>
+
+              <p>
+                Practice water conservation through simple habits.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       5. OFFLINE SCHEDULE
+  ========================== -->
+  <section class="schedule section" data-aos="fade-up" data-aos-delay="250">
+
+    <div class="container">
+
+      <div class="section-title">
+        <span class="badge">Offline Event</span>
+        <h2>Upcoming Schedule</h2>
+      </div>
+
+      <div class="schedule-list">
+
+        <!-- item -->
+        <article class="schedule-item">
+
+          <div class="schedule-date">
+            <strong>12</strong>
+            <span>JUN</span>
+          </div>
+
+          <div class="schedule-content">
+
+            <h3>Seoul River Cleanup</h3>
+
+            <p>
+              Community environmental volunteer activity.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- item -->
+        <article class="schedule-item">
+
+          <div class="schedule-date">
+            <strong>25</strong>
+            <span>JUL</span>
+          </div>
+
+          <div class="schedule-content">
+
+            <h3>Forest Restoration Camp</h3>
+
+            <p>
+              Tree planting and ecosystem conservation project.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- item -->
+        <article class="schedule-item">
+
+          <div class="schedule-date">
+            <strong>09</strong>
+            <span>AUG</span>
+          </div>
+
+          <div class="schedule-content">
+
+            <h3>Climate Action Forum</h3>
+
+            <p>
+              Sustainability conference and public seminar.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       6. STEP PROCESS
+  ========================== -->
+  <section class="step section">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <span class="badge">How To Join</span>
+
+        <h2>Participation Process</h2>
+
+      </div>
+
+      <div class="step-grid">
+
+        <!-- step -->
+        <article class="step-card">
+
+          <div class="step-number">01</div>
+
+          <h3>Choose Program</h3>
+
+          <p>
+            Explore environmental campaigns and select your mission.
+          </p>
+
+        </article>
+
+        <!-- step -->
+        <article class="step-card">
+
+          <div class="step-number">02</div>
+
+          <h3>Register</h3>
+
+          <p>
+            Complete simple online registration to participate.
+          </p>
+
+        </article>
+
+        <!-- step -->
+        <article class="step-card">
+
+          <div class="step-number">03</div>
+
+          <h3>Join Activity</h3>
+
+          <p>
+            Attend online or offline environmental activities.
+          </p>
+
+        </article>
+
+        <!-- step -->
+        <article class="step-card">
+
+          <div class="step-number">04</div>
+
+          <h3>Share Impact</h3>
+
+          <p>
+            Share your sustainability journey with the community.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <h4>EarthON</h4>
+
+          <p>
+            Global environmental campaign platform.
+          </p>
+        </div>
+
+        <div>
+          <h4>Campaign</h4>
+
+          <ul>
+            <li><a href="#">Climate</a></li>
+            <li><a href="#">Ocean</a></li>
+            <li><a href="#">Forest</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Info</h4>
+
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="program.html">Program</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+
+          <p>earthon@email.com</p>
+
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="copy">
+        © 2026 EarthON. All rights reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+  <!-- Swiper -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+
+<!-- AOS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+<!-- main -->
+<script src="js/main.js"></script>
+
+<!-- page -->
+<script src="js/program.js"></script>
+
+</body>
+</html>
